@@ -226,7 +226,7 @@ Following RCS-003's dependency order:
 6. **`rosen-bridge/watcher`**:
    - `DecredConfig` (`rpc` and `dcrdata` modes, `rpc.cert` TLS support), scanner wiring, health checks, and `AddressManager` Decred validation/decoding via `@rosen-bridge/address-codec`.
 7. **`rosen-bridge/minimum-fee-job`**:
-   - `decredClient.ts`, `DECRED_CONFIRMATION_TARGET = 6`, `DECRED_FALLBACK_FEE_RATE = 0.0001`, `DECRED_MINIMUM_FEE_RATIO = 10`, CoinGecko ID `decred`.
+   - `decredClient.ts`, `DECRED_CONFIRMATION_TARGET = 6`, `DECRED_FALLBACK_FEE_RATE = 0.0001`, `DECRED_MINIMUM_FEE_RATIO = 10` (CoinGecko ID `decred` is configured in token config rather than hardcoded in job code).
 8. **`rosen-bridge/ui`**:
    - `packages/icons` (`decred.svg`), `packages/constants` (`NETWORKS.decred`), `packages/utils` explorer links.
    - `packages/asset-data-adapter` (`DecredExplorerDataAdapter`).
